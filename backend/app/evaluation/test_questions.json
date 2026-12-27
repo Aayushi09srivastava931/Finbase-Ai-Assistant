@@ -1,0 +1,292 @@
+[
+  {
+    "id": "Q01",
+    "type": "direct factual",
+    "question": "What is the minimum amount needed to open a fixed deposit?",
+    "expected_answer": "₹1,000",
+    "expected_source": "sample_1.pdf",
+    "expected_section": "Section 1: Fixed Deposit Tenures",
+    "evidence": ["minimum deposit of ₹1,000", "Fixed Deposit (1-2 Yr); Min Investment: ₹1,000"],
+    "must_include": ["₹1,000"]
+  },
+  {
+    "id": "Q02",
+    "type": "numerical",
+    "question": "What is the personal loan processing fee?",
+    "expected_answer": "1.5% of the sanctioned loan amount (minimum ₹1,000, maximum ₹15,000), plus 18% GST",
+    "expected_source": "sample_5.pdf",
+    "expected_section": "Section 4.2: Upfront Processing Charges",
+    "evidence": ["processing fee is 1.5%", "1.5% of loan amount", "1.5% of the sanctioned loan amount"],
+    "must_include": ["1.5%", "₹1,000", "₹15,000", "18%"]
+  },
+  {
+    "id": "Q03",
+    "type": "conditional",
+    "question": "What is the foreclosure charge if I close my personal loan before 24 months?",
+    "expected_answer": "3% of the outstanding principal (the fee schedule adds 18% GST)",
+    "expected_source": "sample_5.pdf",
+    "expected_section": "Section 6.2: Foreclosure Charges & Rules",
+    "evidence": ["3% of the outstanding principal", "3.0% of outstanding principal"],
+    "must_include": [["3%", "3.0%"], "outstanding principal"]
+  },
+  {
+    "id": "Q04",
+    "type": "conditional",
+    "question": "Can I close my personal loan within 3 months of taking it?",
+    "expected_answer": "No. Full foreclosure is not permitted in the first 6 months after disbursal",
+    "expected_source": "sample_5.pdf",
+    "expected_section": "Section 6.2: Foreclosure Charges & Rules",
+    "evidence": ["not permitted within the initial 6 months"],
+    "must_include": [["6 months", "six months"], ["not permitted", "not allowed", "cannot", "can't", "can not"]]
+  },
+  {
+    "id": "Q05",
+    "type": "conditional",
+    "question": "How much of my personal loan can I prepay without paying a penalty?",
+    "expected_answer": "Up to 25% of the outstanding principal once per financial year, after at least 6 EMIs",
+    "expected_source": "sample_5.pdf",
+    "expected_section": "Section 6.1: Part-Prepayment Terms",
+    "evidence": ["up to 25% of the current outstanding principal", "up to 25% of the outstanding principal", "up to 25% of principal"],
+    "must_include": ["25%", "financial year", ["6 consecutive", "six consecutive", "6 emi", "six emi", "6 monthly"]]
+  },
+  {
+    "id": "Q06",
+    "type": "comparison",
+    "question": "What is the difference between the regular and senior citizen fixed deposit rates for a deposit of 1 to 2 years?",
+    "expected_answer": "Regular customers get 7.50% p.a. and senior citizens 8.00% p.a., a difference of 0.50%",
+    "expected_source": "sample_1.pdf",
+    "expected_section": "Section 1: Fixed Deposit Tenures",
+    "evidence": ["Regular Customer Rate (p.a.): 7.50% p.a.", "regular rate of 7.50%"],
+    "must_include": [["7.50%", "7.5%"], ["8.00%", "8%"]]
+  },
+  {
+    "id": "Q07",
+    "type": "comparison",
+    "question": "How do the foreign currency markup fees differ between the Neo, Luxe and Metal credit cards?",
+    "expected_answer": "Neo 3.50%, Luxe 1.50%, Metal 1.00%",
+    "expected_source": "sample_3.pdf",
+    "expected_section": "Section 1: Card Tiers; Section 21: Fee Schedule",
+    "evidence": ["Foreign Currency Markup: 3.50%", "Reduced markup of 1.50%", "1.00% markup on international", "Fee Item: Foreign Currency Markup Fee"],
+    "must_include": [["3.50%", "3.5%"], ["1.50%", "1.5%"], ["1.00%", "1%"]]
+  },
+  {
+    "id": "Q08",
+    "type": "numerical",
+    "question": "What is the credit card late payment fee if my balance is ₹8,000?",
+    "expected_answer": "₹750 plus GST (balances from ₹5,001 to ₹10,000)",
+    "expected_source": "sample_3.pdf",
+    "expected_section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+    "evidence": ["Late Payment Fee (₹5,001 - ₹10,000)"],
+    "must_include": ["₹750", "GST"]
+  },
+  {
+    "id": "Q09",
+    "type": "numerical",
+    "question": "What interest is charged on an unpaid credit card balance?",
+    "expected_answer": "3.49% per month (41.88% per annum)",
+    "expected_source": "sample_3.pdf",
+    "expected_section": "Section 3.3: Finance Charges and APR",
+    "evidence": ["3.49% per month"],
+    "must_include": ["3.49%"]
+  },
+  {
+    "id": "Q10",
+    "type": "multi-condition",
+    "question": "What do I need to have ready for Video KYC?",
+    "expected_answer": "Original physical PAN card, a blank white sheet of paper and a black or blue pen, internet with camera and microphone, and GPS enabled in India",
+    "expected_source": "sample_6.pdf",
+    "expected_section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+    "evidence": ["original physical PAN card", "Device geolocation (GPS)", "blank white sheet of paper"],
+    "must_include": ["PAN", ["white paper", "white sheet", "blank sheet"], "pen", ["GPS", "geolocation"]]
+  },
+  {
+    "id": "Q11",
+    "type": "multi-condition",
+    "question": "What are the eligibility requirements for a salaried person applying for a personal loan?",
+    "expected_answer": "Indian citizen aged 21 to 58; net salary of at least ₹25,000 by bank transfer; 6 months with the current employer and 12 months total experience; bureau score of 720 or more; no overdue payments in 12 months; FOIR up to 55%",
+    "expected_source": "sample_5.pdf",
+    "expected_section": "Section 2: Borrower Eligibility Criteria",
+    "evidence": ["salary of ₹25,000", "bureau score", "Minimum Age: 21", "6 months with the current employer"],
+    "must_include": ["₹25,000", "720", "21", ["6 months", "six months"]]
+  },
+  {
+    "id": "Q12",
+    "type": "cross-document",
+    "question": "Do I need a PAN card for a personal loan, and what is the minimum monthly salary to qualify?",
+    "expected_answer": "Yes, PAN is mandatory for personal loans, and the minimum net monthly salary is ₹25,000",
+    "expected_source": ["sample_6.pdf", "sample_5.pdf"],
+    "expected_section": "KYC Section 2; Personal loan Section 2.2",
+    "evidence": ["Mandatory for credit cards, personal loans", "monthly in-hand salary of ₹25,000"],
+    "must_include": [["mandatory", "required", "need", "yes"], "₹25,000"]
+  },
+  {
+    "id": "Q13",
+    "type": "cross-document",
+    "question": "Is there a charge for IMPS transfers, and how quickly is a failed IMPS reversal completed?",
+    "expected_answer": "IMPS transfers are free, and FinBase reverses a failed IMPS transaction within T+1 business day",
+    "expected_source": ["sample_4.pdf", "sample_2.pdf"],
+    "expected_section": "Savings Section 3; Payments Section 21",
+    "evidence": ["IMPS (Immediate Payment Service): Free", "IMPS Technical Reversal Failure", "IMPS, NEFT, and RTGS outward transfers are 100% free", "UPI & IMPS Outward Transfers"],
+    "must_include": [["free", "no charge", "₹0", "no fee"], ["T+1", "T + 1"]]
+  },
+  {
+    "id": "Q14",
+    "type": "paraphrased",
+    "question": "How long before money from a failed UPI payment comes back to me?",
+    "expected_answer": "Within T+2 business days",
+    "expected_source": "sample_2.pdf",
+    "expected_section": "Section 2: Failed Transactions and Auto-Reversal TAT",
+    "evidence": ["within T+2 business days"],
+    "must_include": [["T+2", "T + 2"]]
+  },
+  {
+    "id": "Q15",
+    "type": "paraphrased",
+    "question": "I think someone is using my cards without permission. How do I block them right away and who do I call?",
+    "expected_answer": "Freeze all cards in the app under Security, and call the 24/7 fraud helpline 1800-346-2273 (1800-FIN-BASE)",
+    "expected_source": "sample_6.pdf",
+    "expected_section": "Section 6: Emergency Account & Card Blocking Protocols",
+    "evidence": ["1800-346-2273", "Freeze All Cards"],
+    "must_include": ["freeze", ["1800-346-2273", "1800-FIN-BASE"]]
+  },
+  {
+    "id": "Q16",
+    "type": "paraphrased",
+    "question": "I have not used my account in three years. What has happened to it and how do I get it working again?",
+    "expected_answer": "After 24 months without transactions it is dormant. Reactivate it in the app with a digital re-KYC self-declaration and video verification",
+    "expected_source": "sample_6.pdf",
+    "expected_section": "Section 4: Account Inactivity, Dormancy, and Reactivation",
+    "evidence": ["Dormant Account", "24 continuous months"],
+    "must_include": ["dormant", "KYC", "video"]
+  },
+  {
+    "id": "Q17",
+    "type": "multi-part",
+    "question": "What is the daily UPI limit, and what is it in the first 24 hours after I reset my PIN?",
+    "expected_answer": "₹1,00,000 a day (up to 20 transactions), and ₹5,000 in the first 24 hours after a PIN reset",
+    "expected_source": "sample_2.pdf",
+    "expected_section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+    "evidence": ["Daily UPI Limit: Up to ₹1,00,000", "maximum cumulative limit of ₹5,000", "maximum of ₹5,000 for the first 24 hours"],
+    "must_include": ["₹1,00,000", "₹5,000"]
+  },
+  {
+    "id": "Q18",
+    "type": "direct factual",
+    "question": "What are the Video KYC operating hours?",
+    "expected_answer": "Monday to Saturday, 9:00 AM to 8:00 PM IST, closed on national holidays",
+    "expected_source": "sample_6.pdf",
+    "expected_section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+    "evidence": ["Monday through Saturday from 9:00 AM to 8:00 PM"],
+    "must_include": ["Monday", "Saturday", ["9:00", "9 AM"], ["8:00", "8 PM"]]
+  },
+  {
+    "id": "Q19",
+    "type": "conditional",
+    "question": "What is my liability if I report a fraudulent transaction 5 days after getting the alert?",
+    "expected_answer": "Capped at ₹5,000 or the transaction value, whichever is lower",
+    "expected_source": "sample_6.pdf",
+    "expected_section": "Section 5: Electronic Fraud & Zero Liability Policy",
+    "evidence": ["capped at ₹5,000"],
+    "must_include": ["₹5,000", ["lower", "less"]]
+  },
+  {
+    "id": "Q20",
+    "type": "numerical",
+    "question": "What savings interest rates apply to a balance of ₹5,00,000?",
+    "expected_answer": "3.50% p.a. on the first ₹1,00,000 and 6.00% p.a. on the remaining ₹4,00,000",
+    "expected_source": "sample_4.pdf",
+    "expected_section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+    "evidence": ["Annual Interest Rate (p.a.): 6.00%", "incremental ₹4,00,000 earns 6.00%"],
+    "must_include": [["3.50%", "3.5%"], ["6.00%", "6%"]]
+  },
+  {
+    "id": "Q21",
+    "type": "direct factual",
+    "question": "What does a physical debit card cost?",
+    "expected_answer": "₹199 plus GST to issue, and an annual fee of ₹199 plus GST",
+    "expected_source": "sample_4.pdf",
+    "expected_section": "Section 21: Master Schedule of Savings Account Charges",
+    "evidence": ["Physical Debit Card Issuance", "one-time issuance fee of ₹199", "Physical Debit Card Annual Fee"],
+    "must_include": ["₹199", "annual"]
+  },
+  {
+    "id": "Q22",
+    "type": "conflicting information",
+    "question": "If an online merchant debit fails, how soon is it reversed and from when is delay compensation paid?",
+    "expected_answer": "Reversed within T+2 business days. The policy text pays ₹100 a day beyond T+2, but the schedule says beyond T+5 for merchant payments",
+    "expected_source": "sample_2.pdf",
+    "expected_section": "Section 2; Section 21",
+    "evidence": ["P2M Merchant Online Debit Failed", "reversal takes longer than T+2 business days"],
+    "must_include": [["T+2", "T + 2"], ["T+5", "T + 5"], "₹100"]
+  },
+  {
+    "id": "Q23",
+    "type": "conflicting information",
+    "question": "Over which year is spending counted for the FinBase Luxe annual fee waiver?",
+    "expected_answer": "The card tier section says the preceding membership year and the FAQ says the previous calendar year (spend above ₹1,20,000)",
+    "expected_source": "sample_3.pdf",
+    "expected_section": "Section 1.2; Section 23",
+    "evidence": ["preceding membership year", "previous calendar year"],
+    "must_include": ["membership year", "calendar year"]
+  },
+  {
+    "id": "Q24",
+    "type": "exclusion",
+    "question": "Can I trade Bitcoin on FinBase?",
+    "expected_answer": "No. FinBase does not offer cryptocurrency trading or wallets",
+    "expected_source": "sample_1.pdf",
+    "expected_section": "Section 22: Explicit Product Exclusions",
+    "evidence": ["cryptocurrency trading"],
+    "must_include": [["no", "not"], ["bitcoin", "crypto"]]
+  },
+  {
+    "id": "Q25",
+    "type": "follow-up",
+    "previous": "What is the foreclosure charge for a personal loan closed before 24 months?",
+    "question": "And what about after that?",
+    "expected_answer": "1.5% of the outstanding principal",
+    "expected_source": "sample_5.pdf",
+    "expected_section": "Section 6.2: Foreclosure Charges & Rules",
+    "evidence": ["reduced to 1.5%", "Foreclosure Charge (>= 24 Months)"],
+    "must_include": ["1.5%"]
+  },
+  {
+    "id": "Q26",
+    "type": "follow-up",
+    "previous": "What is the annual fee for the FinBase Metal credit card?",
+    "question": "How can I get it waived?",
+    "expected_answer": "By spending more than ₹5,00,000 in a year",
+    "expected_source": "sample_3.pdf",
+    "expected_section": "Section 1.3: FinBase Metal Credit Card",
+    "evidence": ["Waived upon crossing ₹5,00,000", "Waived at ₹5L spend"],
+    "must_include": [["₹5,00,000", "5 lakh", "₹5L"]]
+  },
+  {
+    "id": "Q27",
+    "type": "unanswerable",
+    "question": "Does FinBase offer a 30-year home loan?",
+    "expected_answer": "Not available in the knowledge base",
+    "answerable": false
+  },
+  {
+    "id": "Q28",
+    "type": "unanswerable",
+    "question": "What is the interest rate on a FinBase car loan?",
+    "expected_answer": "Not available in the knowledge base",
+    "answerable": false
+  },
+  {
+    "id": "Q29",
+    "type": "unanswerable",
+    "question": "What interest rate would I pay on a loan against my fixed deposit?",
+    "expected_answer": "Not available in the knowledge base",
+    "answerable": false
+  },
+  {
+    "id": "Q30",
+    "type": "unanswerable",
+    "question": "What is the fee for sending an international SWIFT transfer from my savings account?",
+    "expected_answer": "Not available in the knowledge base",
+    "answerable": false
+  }
+]

@@ -1,0 +1,17 @@
+# Runtime dependencies. Enough to serve the API with EMBEDDING_BACKEND=onnx (no PyTorch).
+# Versions are pinned: newer releases have changed APIs (tokenizers 1.0, for one).
+fastapi==0.169.0
+uvicorn==0.58.0
+pymupdf==2.3
+langchain-text-splitters==1.2.0
+chromadb==1.5.9
+onnxruntime==1.32.0
+tokenizers==0.23.3
+huggingface-hub==2.8.0
+rank-bm25==0.2.2
+numpy==2.4.6
+google-genai==3.12.0
+httpx==0.29.0
+httpx2==2.18.2
+python-dotenv==1.2.5
+pydantic==2.14.4

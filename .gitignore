@@ -1,0 +1,17 @@
+venv/
+backend/venv/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+*.pyc
+.DS_Store
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+backend/logs/
+backend/model_cache/
+backend/app/evaluation/.cache/

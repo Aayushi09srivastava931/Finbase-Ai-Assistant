@@ -1,0 +1,6 @@
+# Local development: runtime + Sentence Transformers + tests.
+-r requirements-deploy.txt
+sentence-transformers==6.3.0
+torch==2.16.0
+transformers==5.27.1
+pytest==9.2.0

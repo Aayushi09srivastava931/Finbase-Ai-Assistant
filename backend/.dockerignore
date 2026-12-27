@@ -1,0 +1,8 @@
+venv/
+.env
+__pycache__/
+*.pyc
+vector_store/
+model_cache/
+logs/
+app/evaluation/.cache/
